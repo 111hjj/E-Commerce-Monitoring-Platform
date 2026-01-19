@@ -4,7 +4,7 @@
 
 基于FastAPI构建的智能监控后端系统，提供KPI数据监控、库存预警、预测分析和告警管理功能。
 
-## 🚀 项目概述
+## 项目概述
 
 AI监控后端是一个企业级监控解决方案，集成了实时数据采集、智能预测分析和自动化告警管理。系统采用异步架构设计，支持高并发请求，并提供灵活的任务调度机制。
 
@@ -17,7 +17,7 @@ AI监控后端是一个企业级监控解决方案，集成了实时数据采集
 - **任务调度**: 可配置的监控任务调度系统
 - **报告生成**: 自动生成监控报告和预测报告
 
-## 📁 项目结构
+## 项目结构
 
 ```
 ai-monitoring-backend/
@@ -43,7 +43,7 @@ ai-monitoring-backend/
 └── .gitignore                  # Git忽略配置
 ```
 
-## 🛠 技术栈
+##  技术栈
 
 - **框架**: FastAPI + Uvicorn
 - **数据库**: SQLAlchemy (支持多种数据库)
@@ -51,12 +51,12 @@ ai-monitoring-backend/
 - **数据处理**: Pandas + NumPy
 - **API文档**: OpenAPI 3.0 (自动生成Swagger UI)
 
-## 📦 安装部署
+## 安装部署
 
 ### 环境要求
 
 - Python 3.8+
-- PostgreSQL/MySQL/SQLite
+- MySQL
 
 ### 安装步骤
 
@@ -92,7 +92,7 @@ API_PORT=8000
 uvicorn src.main:app --host 0.0.0.0 --port 8000 --reload
 ```
 
-## 📡 API文档
+##  API文档
 
 启动服务后访问: `http://localhost:8000/docs`
 
@@ -148,7 +148,7 @@ curl -X POST "http://localhost:8000/monitoring/start-monitoring-task" \
   -d '{"interval": 300, "task_id": "custom_monitoring"}'
 ```
 
-## 🔧 核心模块说明
+##  核心模块说明
 
 ### 1. 监控代理 (Monitoring Agent)
 
@@ -238,7 +238,7 @@ class MonitoringScheduler:
         """关闭调度器"""
 ```
 
-## 🎯 告警类型与级别
+##  告警类型与级别
 
 ### 告警状态 (AlertStatus)
 - `active`: 活跃
@@ -257,21 +257,21 @@ class MonitoringScheduler:
 - `error`: 错误预警
 - `security`: 安全预警
 
-## 📊 监控报告
+##  监控报告
 
 系统支持自动生成两种类型的报告：
 
 1. **监控报告**: 包含实时监控数据和分析结果
 2. **预测报告**: 基于历史数据的预测分析报告
 
-## 🔒 安全特性
+## 安全特性
 
 - 输入数据验证
 - 数据库连接安全
 - 异步任务隔离
 - 错误处理和日志记录
 
-## 🤝 贡献指南
+##  贡献指南
 
 1. Fork 本仓库
 2. 创建特性分支 (`git checkout -b feature/AmazingFeature`)
@@ -279,11 +279,11 @@ class MonitoringScheduler:
 4. 推送到分支 (`git push origin feature/AmazingFeature`)
 5. 创建 Pull Request
 
-## 📄 许可证
+##  许可证
 
 本项目采用 MIT 许可证 - 详情请查看 [LICENSE](LICENSE) 文件。
 
-## 📞 联系方式
+##  联系方式
 
 - 项目地址: https://gitee.com/hem-haw-haw-haw/ai-monitoring-backend
 - 问题反馈: 请在项目Issue页面提交
