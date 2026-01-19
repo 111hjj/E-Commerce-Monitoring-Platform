@@ -1,0 +1,50 @@
+# 虚拟环境
+venv/
+env/
+*.venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 测试和覆盖率
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+
+# 构建和打包
+build/
+dist/
+*.egg-info/
+
+# 日志
+logs/
+*.log
+
+# 数据库
+*.db
+*.sqlite3
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 配置文件
+*.ini
+*.cfg
+
+# 其他
+*.bak
+*.tmp
+*.swp

@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+mysql-connector-python
+langgraph
+langchain
+langchain-zhipu
+pydantic
+pydantic-settings
+python-dotenv
+redis
+requests
+apscheduler
