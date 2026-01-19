@@ -8,6 +8,5 @@ langchain-zhipu
 pydantic
 pydantic-settings
 python-dotenv
-redis
 requests
 apscheduler
